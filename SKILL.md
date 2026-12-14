@@ -63,8 +63,10 @@ description: >-
 python ".agents/skills/forensic-dd/scripts/verify_identifiers.py" --uscc "<18位统一社会信用代码>" --icp "<网站ICP备案号>" --est-year <成立年份> --patents <专利数> --copyrights <软著数> --claimed-total <官网宣称总数>
 ```
 
-### 阶段 4：撰写 7 模块博客园（CNBlogs）成品报告
-严格对照 [scoring_rubric.md](./references/scoring_rubric.md) 成稿：四维全部从 `0%` 起步，严禁使用禁用和稀泥/吹捧词，Unit Economics 必须锚定本案实测硬数字列算式，所有引用必须原样保留 `search_web` 返回的完整 URL。
+### 阶段 4：撰写 7 模块博客园（CNBlogs）成品报告（强制“动机与利益链”穿刺）
+严格对照 [scoring_rubric.md](./references/scoring_rubric.md) 成稿：
+- **严禁做“冷冰冰的事实罗列员”！** 挖出 0 参保子公司、同区双壳、子大于母、融资前突击退伙、跨界影视法人、借公立医院/高校/大厂开源成果抢注备案吃财政补贴、再回头中标同一体系项目、实控人退市/商誉爆雷前科等任何异常时，必须在第三章开篇单设 **`#### 核心法证拷问：为什么这么干？背后的动机、利益链与制度寻租闭环`**，按 **“谁出钱 / 谁出数据与背书 / 谁过票与套补 / 谁规避监管红线 / 谁高位接盘”** 五步法把所有零散异常焊成一条逻辑严密的利益链（同时严守零幻觉法律边界：已实证违纪违法直给铁证，未司法定罪的利益链以“核心法证拷问 + 制度套利闭环归因”呈现，绝不编造虚假案号或罪名）。
+- 四维全部从 `0%` 起步，严禁使用禁用和稀泥/吹捧词，Unit Economics 必须锚定本案实测硬数字列算式，所有引用必须原样保留 `search_web` 返回的完整 URL。
 
 ### 阶段 5：强制跑 7 道自动质检门禁（不过关严禁交卷，纯离线零联网）
 报告落盘后，必须运行 [audit_report.py](./scripts/audit_report.py) 执行自动审计：
