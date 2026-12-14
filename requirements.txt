@@ -10,3 +10,12 @@ ddgs>=9.0.0
 
 # 微软开源本地 PDF/DOCX/XLSX/HTML 转 Markdown 解析器（精读年报/招投标/补贴公示原文）
 markitdown>=0.1.0
+
+# 开源网页正文去噪提取 CLI（trafilatura -u <url>，剥离导航/广告/JS，比原网页省 70%-85% Token）
+trafilatura>=1.12.0
+
+# 本地免 Key 域名 WHOIS 核查（0 Token 秒查域名真实注册年份、注册商与关联壳撞车）
+python-whois>=0.9.4
+
+# 本地免 Key DNS 解析（秒查 A/MX/SPF 记录，核验企业邮箱配置与多壳共服务器 IP）
+dnspython>=2.6.0
