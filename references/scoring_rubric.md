@@ -1,0 +1,44 @@
+# Zero-Base Scoring, Strict Entity Isolation & Hard Caps Rubric
+
+## 1. Zero-Base Scoring Principle
+Every dimension starts at **`0%`** (never deduct from 100%, never award polite 40%–70% passing scores). Every `+1%` requires a verifiable, non-PR hard fact belonging strictly to the target legal entity itself.
+
+## 2. Strict Legal-Entity Isolation (Anti-MNC / Anti-SOE Halo Rule)
+If the target is a **100% wholly-owned foreign sales/regional subsidiary** (e.g., German/US MNC China sales entity) or a **100% captive SOE internal subsidiary**:
+- NEVER transfer the parent group's global patents, core R&D, global revenue, or market cap onto the local sales/service entity!
+- **资本投资推荐率**: Hard-locked at **`0%`** (100% closed subsidiary; non-investable by VC/PE/public markets; profits repatriated via transfer pricing).
+- **底层科技贡献率**: Count ONLY independent original R&D created by this local entity itself (if core chips/optics/algorithms belong to overseas HQ and local staff do sales/integration/support, **Hard Cap `≤10%`**).
+- **真实社会贡献率**: Net of monopoly pricing & transfer-pricing profit outflow (**Hard Cap `≤25%`**).
+- **企业独立存在价值率**: **Hard Cap `≤10%`** (if parent revokes supply, brand, or firmware authorization, local entity collapses immediately).
+
+## 3. Unindexed Ghost-Entity & Zero-Conflation Rule
+If the exact full company name returns **zero public registry records**:
+- NEVER grab a same-prefix company in another city and label it an "关联主体" unless shared shareholders or legal representatives are explicitly proven by `search_web`.
+- Classify as an unindexed ghost/micro-shell and lock scores at: **投资 `0%` / 科技 `0%` / 社会 `0%–2%` / 独立 `0%–1%`**.
+
+## 4. Deterministic Hard Caps Table
+
+| Dimension | Trigger Condition | Deterministic Hard Cap |
+| :--- | :--- | :---: |
+| **1. 资本投资推荐率** | Any of: (a) 100% closed MNC/SOE subsidiary; (b) linear body-shop / labor dispatch / BPO moderation / VAR software reseller / construction license lending / license channel; (c) ≥5 yrs old with ≤3 invention patents & padded copyrights/CMMI5; (d) website fraud/inflation (fake ICP, inflated headcount/IP); (e) controller/parent delisting, 100% goodwill write-off, Enigma Network, P2P blowup, major fines, court execution; (f) single-giant/single-gov dependency | **`0%` (Hard Reject)** |
+| **2. 底层科技贡献率** | Pure HR/dispatch, traditional insurance brokerage, trading, traditional construction, 3-shift manual moderation/labeling, ghost shell | **`0% – 1%`** |
+| **2. 底层科技贡献率** | IT on-site body-shop, piece-rate testing, foreign CAD/CAE/PLM reseller/glue dev, LLM API wrapper, copyright-padded High-Tech shell | **`1% – 3%`** |
+| **2. 底层科技贡献率** | Wholly-owned foreign sales/local-integration subsidiary (core R&D overseas) OR mature-equipment traditional manufacturing | **`2% – 10%`** |
+| **3. 真实社会贡献率** | Body-shop / night-shift BPO / labor dispatch / Buffer minimum-wage push-out / subsidy arbitrage / labor arbitration | **`2% – 8%`** |
+| **3. 真实社会贡献率** | Environmental cheating, passive safety recall, regulatory fines, or B2G rent-seeking | **`5% – 15%`** |
+| **3. 真实社会贡献率** | Compliant tax-paying MNC China sales subsidiary with transfer-pricing outflow | **`10% – 25%`** |
+| **4. 企业独立存在价值率** | Ghost shell, 0-insured shell, redundant same-district dual shell | **`0% – 3%`** |
+| **4. 企业独立存在价值率** | Single-giant parasite (Huawei/Alibaba/Dongfeng/Meituan perimeter) replaceable in 72h–30d | **`1% – 5%`** |
+| **4. 企业独立存在价值率** | Wholly-owned MNC sales subsidiary (parent cut-off = instant death) / generic licensed channel | **`4% – 10%`** |
+
+## 5. Banned Fluff & Sycophancy Blacklist (Zero Tolerance)
+Never write: `总体合规良好`, `属于行业常规现象`, `主要是常规劳资与合同纠纷`, `具备一定技术实力`, `具备一定积累`, `表现稳健`, `整体稳健`, `正常经营波动`, `根正苗红`, `可放心合作`, `优质的职业发展平台`, `建议结合自身情况综合考量`.
+
+## 6. Mandatory 7-Module CNBlogs Output Structure
+1. `# 【法证尽调】<硬核定性标题>——<目标企业全称>深度穿透报告` + `> ### 📊 谷歌法证尽调（GV / CapitalG）四维量化评级仪表盘`
+2. `## 导语段（定性重锤与四维量化总览）` (must include `*(法证主体消歧声明：...)*`)
+3. `### 一、 置信度 99.5%+ 的核心硬事实提取（仅保留不可篡改证据）`
+4. `### 二、 谷歌技术标准审查：对科技有没有贡献？（Tech DD）`
+5. `### 三、 谷歌法证与商业审查：对社会有没有贡献？有没有独立存在价值？（Forensic & Social Value DD）` (must include Unit Economics math anchored to real retrieved numbers)
+6. `### 四、 四维量化评分矩阵与投资决议对比`
+7. `### 最终判断与法证总结陈词`
