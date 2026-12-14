@@ -34,11 +34,20 @@ If the exact full company name returns **zero public registry records**:
 ## 5. Banned Fluff & Sycophancy Blacklist (Zero Tolerance)
 Never write: `总体合规良好`, `属于行业常规现象`, `主要是常规劳资与合同纠纷`, `具备一定技术实力`, `具备一定积累`, `表现稳健`, `整体稳健`, `正常经营波动`, `根正苗红`, `可放心合作`, `优质的职业发展平台`, `建议结合自身情况综合考量`.
 
-## 6. Mandatory 7-Module CNBlogs Output Structure
+## 6. Mandatory Motive & Interest-Chain Penetration (严禁只列事实不挖动机！)
+Never write a polite "accountant checklist" that lists anomalies without explaining **WHO PROFITS AND WHY**. Whenever ANY of the following anomalies are detected, Section III MUST open with `#### 核心法证拷问：...` stitching every clue into a closed **Motive -> Interest Chain -> Institutional Arbitrage / Rent-Seeking Loop**:
+1. **Same-district dual shell / 0-insured subsidiary / "Son bigger than Father" reg-cap shell**: Interrogate whether it is built to (a) bypass the 10% labor-dispatch statutory cap (`劳务派遣暂行规定`) via "fake tech outsourcing, real dispatch", (b) erect a limited-liability layoff/arbitration firewall, (c) qualify as an independent legal entity for local R&D subsidies/100% tax super-deduction that a branch cannot claim, or (d) act as an off-balance-sheet invoicing/billing conduit.
+2. **Pre-IPO / Pre-Series-A sudden partnership exit or swap to 99%:1% micro shells**: Interrogate whether it is to cut off GP unlimited joint-and-several liability (`合伙企业法`), defer 20%–35% personal dividend tax, or scrub sensitive nominee/related-party shadows before state-owned VC due diligence.
+3. **Public hospital / university / SOE / open-source base + 0-patent private wrapper + government voucher/subsidy + winning tenders back from the same public ecosystem**: Expose the **"一鱼多吃" public-resource arbitrage loop** (borrow public data/prestige & open-source weights -> register CAC/software filing under private shell -> harvest 50% fiscal voucher/R&D subsidies -> sell customized projects back to the same public ecosystem -> package story for local state-owned VC bailout/Series A).
+4. **Cross-industry legal rep (e.g., short-drama producer heading a 0-insured medical AI sub) or ad-agency business scope**: Interrogate whether the shell is a nominee shield or a cross-industry marketing/billing conduit.
+5. **Controller's past delisting / 100% goodwill write-off / Enigma Network / P2P blowup**: Connect the historical playbook directly to the current corporate wrapper.
+*(Compliance boundary: Hit verified penalties/executions/delistings directly; frame unproven rent-seeking/arbitrage mechanics rigorously as forensic attribution & institutional arbitrage loops—never fabricate unproven criminal charges or fake case numbers.)*
+
+## 7. Mandatory 7-Module CNBlogs Output Structure
 1. `# 【法证尽调】<硬核定性标题>——<目标企业全称>深度穿透报告` + `> ### 📊 谷歌法证尽调（GV / CapitalG）四维量化评级仪表盘`
 2. `## 导语段（定性重锤与四维量化总览）` (must include `*(法证主体消歧声明：...)*`)
 3. `### 一、 置信度 99.5%+ 的核心硬事实提取（仅保留不可篡改证据）`
 4. `### 二、 谷歌技术标准审查：对科技有没有贡献？（Tech DD）`
-5. `### 三、 谷歌法证与商业审查：对社会有没有贡献？有没有独立存在价值？（Forensic & Social Value DD）` (must include Unit Economics math anchored to real retrieved numbers)
+5. `### 三、 谷歌法证与商业审查：对社会有没有贡献？有没有独立存在价值？（Forensic & Social Value DD）` (must open with `#### 核心法证拷问` motive/interest-chain dissection + Unit Economics math anchored to real retrieved numbers)
 6. `### 四、 四维量化评分矩阵与投资决议对比`
 7. `### 最终判断与法证总结陈词`
