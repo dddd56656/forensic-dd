@@ -1,63 +1,47 @@
-# `forensic-dd` —— 跨模型反虚高企业法证尽调 Skill
+# `forensic-dd` —— 高自由度极简 Token 企业法证尽调 Skill（v6.0 `Neon` 专研版）
 
-一套面向 AI Agent（Antigravity / 兼容 Agent Skills 规范客户端）的**企业深度法证尽调开源技能包**。通过**“6 轮链式二阶追击 + 零基加分硬上限 + 单体隔离铁律 + Python 确定性代码质检门禁 + 高智商自主权（保底不封顶）”**，让低价轻量模型（`flash` 及以上）稳定输出媲美顶级旗舰模型的深度穿透报告，同时释放高智商模型的自由侦查上限。
+一套面向高智力 AI Agent（`Neon` / `Carbon` / `Pro` 及同级模型）的**高自主度企业深度法证尽调开源技能包**。吸收浑水（Muddy Waters）/ 兴登堡（Hindenburg）卖空调查范式、`Evidence-Guided Debiasing`（`arXiv:2607.10411`）证据先行去谄媚机制与极简 XML 认知框架：
 
-- **零第三方付费 API**：不需要注册、不需要登录、不需要任何商业搜索/企信付费 Key、不托管在任何第三方服务器。
-- **核心脚本纯离线零依赖**：`verify_identifiers.py` 与 `audit_report.py` 基于 Python 3.8+ 标准库编写，直接离线运行。
+- **极致省 Token、零八股束缚**：单文件 `SKILL.md` 仅 ~2,000 Tokens（无臃肿 `references/` 填空手册），赋予模型 100% 自由的多跳侦查与叙事空间，拒绝千篇一律的模板复读与道德说教软化。
+- **8 款现成开源工具直连（0 注册 / 0 API Key / 0 第三方托管）**：直接复用成熟开源库完成网页正文去噪、域名/IP 碰撞、财报拉取、Beneish M-Score 财务造假排雷、Benford's Law 数字操纵检验与国标 Mod-31 离线核验，绝不重复造轮子。
 
 ---
 
-## 目录结构
+## 目录结构（纯 5 文件极简架构）
 
 ```text
 .agents/skills/forensic-dd/
-├── SKILL.md                        # 主技能规范（5 阶段流水线 + 保底不封顶协议）
+├── SKILL.md                        # 主技能规范（极简 XML 高自主度法证穿透协议）
 ├── README.md                       # 本说明文档
-├── requirements.txt                # 本地零登录开源增强工具依赖（akshare / ddgs / markitdown）
-├── references/
-│   ├── search_playbooks.md         # 6 轮 24–36 次链式二阶追击布尔检索剧本
-│   └── scoring_rubric.md           # 零基打分、外企/央企单体隔离铁律与硬上限表
+├── requirements.txt                # 本地零登录开源工具依赖清单
 └── scripts/
-    ├── verify_identifiers.py       # 纯离线：国标 Mod-31 信用代码校验 + ICP 验真 + 软著注水率算账
-    └── audit_report.py             # 纯离线：7 道自动报告质检与防膨胀硬门禁（不过关返回 EXIT=1）
+    ├── verify_identifiers.py       # 纯标准库离线：国标 Mod-31 信用代码校验 + ICP 验真 + 软著泡沫率算账
+    └── audit_report.py             # 纯标准库离线：真伪 URL + Mod-31 + CommonMark 加粗防破损门禁
 ```
 
 ---
 
-## 快速安装（开箱即用）
-
-1. **安装 Skill**：
-   - 项目级使用：直接将本目录置于仓库 `.agents/skills/forensic-dd/`（已随本分支就绪）；
-   - 全局复用：将本目录复制到 `~/.gemini/skills/forensic-dd/` 即可在所有项目自动生效。
-2. **一键安装本地零登录开源增强工具（Python 3.10+）**：
-   ```bash
-   pip install -r .agents/skills/forensic-dd/requirements.txt
-   ```
-   - `akshare`：本地免 Key 拉取 A 股/港股/新三板三大财务报表与公告；
-   - `ddgs`：本地免 Key 多引擎命令行补搜（`ddgs text -k "<关键词>" -m 10`）；
-   - `markitdown`：微软开源本地 PDF/DOCX/XLSX/HTML 转 Markdown 工具。
-
----
-
-## 本地校验脚本独立用法
+## 快速安装
 
 ```bash
-# 1. 写稿前：校验 18 位统一社会信用代码（GB 32100-2015 Mod-31）、ICP 备案格式与软著注水率
-python .agents/skills/forensic-dd/scripts/verify_identifiers.py \
-  --uscc 913100007030094231 \
-  --icp "苏ICP备18040086号-1" \
-  --est-year 2000 \
-  --patents 1 \
-  --copyrights 164
-
-# 2. 写稿后：对生成的 Markdown 报告跑 7 道自动质检门禁（返回 PASS / EXIT=0 方可交付）
-python .agents/skills/forensic-dd/scripts/audit_report.py "你的企业报告.md"
+pip install -r .agents/skills/forensic-dd/requirements.txt
 ```
+
+集成的本地免 Key 开源工具：
+- `trafilatura`：网页正文极速去噪提取（剥离 HTML 导航/广告/JS，节省 70%–85% Token）；
+- `python-whois` + `dnspython`：0 Token 秒查官网域名真实注册年份、A/MX 记录与多壳共用服务器 IP；
+- `akshare`：免 Key 直拉 A 股/港股/新三板官方三大财务报表；
+- `valueinvest` + `pybenford`：开源财务红旗排雷引擎（`AccountingRedFlagsEngine` / Beneish M-Score / F-Score）与本福特定律（Benford's Law）数字异常分布检验；
+- `markitdown` + `ddgs`：政府补贴/招投标 PDF/DOCX/XLSX 附件解析与本地多引擎命令行补搜。
 
 ---
 
-## 推荐模型档位（实测基线）
+## 离线真伪与排版校验脚本
 
-- **最低性价比推荐**：`flash` 及以上档位（实测在 6 轮链式追击 + 代码门禁约束下，可稳定实现 0 幻觉、30+ 条完整 URL 与高密度穿透）。
-- **旗舰/高智商模型**：自动激活 `SKILL.md` 中的**“保底不封顶”自主权协议**，可自由加开第 7–10 轮非典型深挖并在一手硬证充分时行使强证据豁免权。
-- **不推荐**：极轻量 `flash_lite` 档位（实测在多跳引用负载下仍会编造信用代码并输出截断假链接）。
+```bash
+# 1. 校验 18 位统一社会信用代码（GB 32100-2015 Mod-31）、ICP 备案号与软著泡沫比
+python .agents/skills/forensic-dd/scripts/verify_identifiers.py --uscc 91310117MA7ATDWL8H --icp "沪ICP备2021012364号" --est-year 2021 --patents 0 --copyrights 31
+
+# 2. 成稿后事实真伪与 CommonMark 排版完整性门禁（PASS / EXIT=0 方可交付）
+python .agents/skills/forensic-dd/scripts/audit_report.py "目标企业法证报告.md"
+```
