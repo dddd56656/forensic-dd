@@ -1,0 +1,12 @@
+# forensic-dd 本地零登录开源增强工具依赖（0注册 / 0 API Key / 0第三方托管）
+# 安装命令：pip install -r .agents/skills/forensic-dd/requirements.txt
+# 注意：核心校验脚本 verify_identifiers.py 与 audit_report.py 为纯 Python 标准库实现，零外部依赖即可离线运行。
+
+# A股/港股/新三板三大财务报表与公开行情直拉（开源免费）
+akshare>=1.20.0
+
+# 本地免 Key 多引擎网页/新闻补搜 CLI（ddgs text -k "..."）
+ddgs>=9.0.0
+
+# 微软开源本地 PDF/DOCX/XLSX/HTML 转 Markdown 解析器（精读年报/招投标/补贴公示原文）
+markitdown>=0.1.0
