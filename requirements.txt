@@ -19,3 +19,9 @@ python-whois>=0.9.4
 
 # 本地免 Key DNS 解析（秒查 A/MX/SPF 记录，核验企业邮箱配置与多壳共服务器 IP）
 dnspython>=2.6.0
+
+# 开源财务排雷与造假/破产量化引擎（AccountingRedFlagsEngine / Beneish M-Score / Altman Z-Score）
+valueinvest>=1.8.0
+
+# 开源法证会计本福特定律（Benford's Law）财务与招采数字操纵检验库
+pybenford>=0.3.1
